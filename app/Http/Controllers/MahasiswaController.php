@@ -31,7 +31,7 @@ class MahasiswaController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'nim' => 'required|unique:mahasiswas,nim',
+            'nim' => 'required',
             'nama' => 'required',
             'kelas' => 'required',
             'matakuliah' => 'required',
@@ -66,6 +66,7 @@ class MahasiswaController extends Controller
     public function update(Request $request, $nim)
     {
         $request->validate([
+            'nim' => 'required',
             'nama' => 'required',
             'kelas' => 'required',
             'matakuliah' => 'required',
